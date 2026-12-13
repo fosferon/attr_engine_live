@@ -3,3 +3,4 @@
 /doc/
 *.beam
 *.ez
+.DS_Store
