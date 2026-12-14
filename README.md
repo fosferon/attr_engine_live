@@ -1,6 +1,6 @@
 # AttrEngineLive
 
-Phoenix LiveView components for [AttrEngine](https://github.com/fosferon/attr_engine)
+Phoenix LiveView components for [AttrEngine](https://hex.pm/packages/attr_engine)
 attribute sets: render a resolved attribute set in display mode, or in edit mode
 with inline controls chosen from each field's `data_config.type`.
 
@@ -21,7 +21,7 @@ events; your LiveView decides what to persist.
 ```elixir
 def deps do
   [
-    {:attr_engine_live, github: "fosferon/attr_engine_live"}
+    {:attr_engine_live, "~> 0.1"}
   ]
 end
 ```
@@ -76,4 +76,4 @@ parsed change to the block's data or per-instance `ui_config`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See `LICENSE`.
