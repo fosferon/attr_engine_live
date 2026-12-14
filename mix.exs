@@ -30,7 +30,7 @@ defmodule AttrEngineLive.MixProject do
 
   defp deps do
     [
-      {:attr_engine, github: "fosferon/attr_engine"},
+      {:attr_engine, "~> 0.6"},
       {:phoenix_live_view, "~> 1.0"},
       {:phoenix_html, "~> 4.1"},
       {:jason, "~> 1.2"},
